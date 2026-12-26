@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #0A6660;
+  --color-brand-dark: #074C47;
+  --color-brand-soft: #E3F4F1;
+  --color-canvas: #F4F7F8;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #ECF2F3;
+  --color-border-hairline: #DCE5E7;
+  --color-ink: #0F2326;
+  --color-ink-muted: #465E61;
+  --color-whatsapp: #0E8A4F;
+  --color-whatsapp-dark: #0A6D3E;
+  --font-display: "Outfit", "Noto Sans Gujarati", system-ui, sans-serif;
+  --font-sans: "DM Sans", "Noto Sans Gujarati", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .pb-safe {
+    padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+  }
+
+  .pt-safe {
+    padding-top: env(safe-area-inset-top);
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

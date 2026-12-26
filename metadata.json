@@ -1,0 +1,6 @@
+{
+  "name": "Care Help Centre Junagadh",
+  "description": "Mobile app for Care Help Centre Junagadh (carejunagadh.in) — authorized CSC digital services, certificates, welfare schemes, document checklists, timings, and instant WhatsApp support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

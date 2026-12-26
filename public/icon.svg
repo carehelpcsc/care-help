@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Care Help Centre Junagadh">
+  <rect width="512" height="512" rx="96" fill="#0B5D5B" />
+  <path d="M256 96L128 152v100c0 88 54 166 128 196 74-30 128-108 128-196V152L256 96z" fill="none" stroke="#FFFFFF" stroke-width="26" stroke-linejoin="round" />
+  <path d="M256 238c-16-24-48-20-52 8-4 28 30 50 52 68 22-18 56-40 52-68-4-28-36-32-52-8z" fill="#FFFFFF" />
+  <path d="M168 320c28-18 66-22 104-12 24 6 48-6 64-22 10-10 22 2 12 16-22 30-56 46-98 44-32-2-58 4-82 14" fill="none" stroke="#FFFFFF" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
